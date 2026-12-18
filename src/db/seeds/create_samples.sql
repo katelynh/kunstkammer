@@ -7,6 +7,6 @@ CREATE TABLE IF NOT EXISTS samples (
     year SMALLINT NOT NULL CHECK (event_year BETWEEN 1800 AND 2100),
     timestamp_seconds INTEGER NOT NULL CHECK (timestamp_seconds >= 0),
     duration_seconds INTEGER NOTNULL CHECK (duration_seconds >= 0),
-    created_at timestamptz NOT NULL DEFAULT now()
+    enteredOn timestamptz NOT NULL DEFAULT now()
 );
 
